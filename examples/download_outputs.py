@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["requests>=2.31"]
+# dependencies = ["requests>=2.33.0"]
 # ///
 """List a session's score CSVs and download them.
 

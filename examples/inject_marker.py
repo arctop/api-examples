@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["requests>=2.31"]
+# dependencies = ["requests>=2.33.0"]
 # ///
 """Stamp a marker into one or more currently live recordings.
 
